@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ thống chuyên cần nội bộ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #fff7fb;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .box {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #f3d0e5;
+        }
+
+        h1 {
+            margin-top: 0;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        select, input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 20px;
+            background: #d946ef;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .status {
+            margin-top: 20px;
+            padding: 10px;
+            background: #fff6fb;
+            border: 1px dashed #f3d0e5;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h1>Hệ thống chuyên cần nội bộ</h1>
+
+    <label>Chọn năm</label>
+    <select>
+        <option>2025</option>
+        <option selected>2026</option>
+        <option>2027</option>
+    </select>
+
+    <label>Chọn tháng</label>
+    <select>
+        <option>1</option>
+        <option>2</option>
+        <option selected>3</option>
+        <option>4</option>
+        <option>5</option>
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+        <option>12</option>
+    </select>
+
+    <label>Upload file chấm công</label>
+    <input type="file">
+
+    <label>Upload file nghỉ phép</label>
+    <input type="file">
+
+    <button>Tạo bảng chuyên cần</button>
+
+    <div class="status">
+        Trạng thái: Đây là bản khung web đầu tiên.  
+        Bước tiếp theo sẽ nối logic đọc file Excel và xuất file chuyên cần.
+    </div>
+
+</div>
+
+</body>
+</html>
